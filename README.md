@@ -78,8 +78,8 @@ docker run -p 6333:6333 qdrant/qdrant
 # 2. Install dependencies
 pip install -r requirements.txt
 
-# 3. Configure your key (see env_var.py) — do NOT commit real keys
-#    set nvidia_key = "<your key>"
+# 3. Set your NVIDIA API key via environment variable (see .env.example)
+export NVIDIA_API_KEY="your_nvidia_api_key"
 
 # 4. Index a folder of documents
 python rag.py ./path/to/your/documents
